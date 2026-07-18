@@ -1,0 +1,6 @@
+# flashloan-arbitrage-lab has NO third-party dependencies.
+# Everything uses the Python standard library (copy, collections, argparse, unittest).
+# Python 3.8+ is all you need:
+#
+#     python demo.py --demo
+#     python -m unittest discover -s tests -v
